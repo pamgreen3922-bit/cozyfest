@@ -393,6 +393,17 @@ section:first-of-type {
   transform: rotate(180deg);
 }
 
+/* Keep "Read Now" links using .recipe-trigger + .comfort-link pointed right */
+.recipe-trigger.comfort-link::after {
+  content: "→";
+  font-size: 1rem;
+  transform: none;
+}
+
+.recipe-trigger.comfort-link:hover::after {
+  transform: translateX(3px);
+}
+
 .recipe-body {
   display: grid;
   grid-template-columns: 1fr 1.25fr;
@@ -567,27 +578,3 @@ section:first-of-type {
   border-radius: calc(var(--radius-card) - 6px);
   padding: 1rem 0.75rem;
   text-align: center;
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-}
-
-.date-week {
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--brand-primary);
-  font-weight: 600;
-}
-
-.date-pill strong {
-  font-family: var(--font-heading);
-  font-size: 1.05rem;
-  font-weight: 400;
-  color: var(--text-main);
-}
-
-.date-range {
-  font-size: 0.9rem;
-  color: var(--text-muted);
-}
