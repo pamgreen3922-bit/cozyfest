@@ -540,3 +540,14 @@ section:first-of-type {
   margin-top: auto;
   align-self: flex-start;
 }
+
+/* Align "Read Now" buttons to the bottom of each card in the grid */
+.grid-2 .card-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid-2 .card-item .comfort-link {
+  margin-top: auto;
+  align-self: flex-start;
+}
