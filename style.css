@@ -78,17 +78,20 @@ strong {
 /* Navigation */
 .site-nav {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 1.5rem;
+  gap: 0.5rem 0.75rem;
   margin-top: 1.5rem;
+  padding: 0 0.5rem;
 }
 
 .site-nav a {
   color: var(--text-muted);
   text-decoration: none;
   font-weight: 500;
-  padding: 0.4rem 1rem;
+  padding: 0.4rem 0.9rem;
   border-radius: 20px;
+  white-space: nowrap;
   transition: var(--transition-smooth);
 }
 
@@ -230,10 +233,23 @@ footer {
   padding-top: 0 !important;
 }
 
-/* Mobile height adjustment */
+/* Mobile height & nav adjustments */
 @media (max-width: 600px) {
   .hero-banner-wrapper {
     height: 180px;
+  }
+
+  .hero-content {
+    margin-top: -3.5rem;
+  }
+
+  .site-nav {
+    gap: 0.4rem 0.5rem;
+  }
+
+  .site-nav a {
+    font-size: 0.9rem;
+    padding: 0.35rem 0.75rem;
   }
 }
 
