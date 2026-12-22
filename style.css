@@ -187,7 +187,7 @@ footer {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 30%; /* Focuses on the cozy scene */
+  object-position: center 65%; /* Focuses on the cozy scene */
   display: block;
 }
 
