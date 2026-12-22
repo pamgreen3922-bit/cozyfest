@@ -181,10 +181,7 @@ footer {
 .hero-banner-wrapper {
   position: relative;
   width: 100%;
-  /* Shows more of the scene without aggressive slicing */
-  aspect-ratio: 21 / 9;
-  max-height: 360px;
-  min-height: 200px;
+  height: 280px;
   overflow: hidden;
 }
 
