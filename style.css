@@ -514,3 +514,34 @@ section:first-of-type {
   font-style: italic;
   color: var(--text-muted);
 }
+
+/* ==========================================================================
+   Reads Page Button
+   ========================================================================== */
+.read-now-btn {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.55rem 1.35rem;
+  background-color: var(--brand-primary);
+  color: var(--bg-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: var(--radius-button);
+  transition: var(--transition-smooth);
+}
+
+.read-now-btn:hover {
+  background-color: var(--brand-hover);
+  transform: translateY(-1px);
+}
+
+.grid-2 .card-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid-2 .card-item .read-now-btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
