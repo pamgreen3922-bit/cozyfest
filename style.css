@@ -284,6 +284,26 @@ section:first-of-type {
   color: rgba(208, 196, 180, 0.78);
 }
 
+.comfort-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.comfort-link {
+  display: inline-flex;
+  margin-top: 0.65rem;
+  text-decoration: none;
+}
+
+.comfort-link::after {
+  content: "→";
+  transform: none;
+}
+
+.comfort-link:hover::after {
+  transform: translateX(2px);
+}
+
 .recipe-meta strong {
   color: var(--brand-primary);
 }
