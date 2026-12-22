@@ -333,6 +333,10 @@ section:first-of-type {
   transform: rotate(180deg);
 }
 
+.recipe-details[open] .recipe-body {
+  margin-top: 2.25rem;
+}
+
 .recipe-body {
   display: grid;
   grid-template-columns: 1fr 1.25fr;
