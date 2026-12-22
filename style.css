@@ -531,11 +531,6 @@ section:first-of-type {
   transition: var(--transition-smooth);
 }
 
-.read-now-btn:hover {
-  background-color: var(--brand-hover);
-  transform: translateY(-1px);
-}
-
 .grid-2 .card-item {
   display: flex;
   flex-direction: column;
