@@ -323,3 +323,38 @@ section:first-of-type {
     gap: 1.5rem;
   }
 }
+
+.recipe-toggle summary.recipe-header {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.recipe-toggle summary.recipe-header::-webkit-details-marker {
+  display: none;
+}
+
+.recipe-toggle summary.recipe-header h2 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.recipe-toggle summary.recipe-header h2::after {
+  content: "+";
+  font-weight: 400;
+  color: var(--brand-primary);
+}
+
+.recipe-toggle[open] summary.recipe-header h2::after {
+  content: "−";
+}
+
+.recipe-toggle[open] .recipe-body {
+  margin-top: 1.25rem;
+}
